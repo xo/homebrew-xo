@@ -1,8 +1,8 @@
 # About homebrew-xo
 
 Provides Homebrew formulas for [xo](https://github.com/xo/xo),
-[usql](https://github.com/xo/usql), and a pkg-config'urable version of Oracle
-InstantClient.
+[usql](https://github.com/xo/usql), [iv](https://github.com/xo/iv), and a
+pkg-config'urable version of Oracle InstantClient.
 
 ## Installing
 
@@ -17,6 +17,9 @@ $ brew install xo
 
 # install usql with "most" drivers
 $ brew install usql
+
+# install iv
+$ brew install iv
 
 # install xo with oracle support
 $ brew install --with-oracle xo
@@ -57,6 +60,9 @@ $ brew upgrade xo
 # upgrade usql
 $ brew upgrade usql
 
+# upgrade iv
+$ brew upgrade iv
+
 # upgrade xo / usql with oracle and odbc support (see oracle installation notes above)
 $ brew upgrade --with-oracle xo
 $ brew upgrade --with-oracle --with-odbc usql
@@ -72,6 +78,9 @@ $ brew uninstall xo
 
 # uninstall usql
 $ brew uninstall usql
+
+# uninstall iv
+$ brew uninstall iv
 
 # remove tap
 $ brew untap xo/xo
