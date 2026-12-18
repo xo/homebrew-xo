@@ -2,8 +2,8 @@
 
 Provides Homebrew formulas for [dbtpl](https://github.com/xo/dbtpl),
 [usql](https://github.com/xo/usql), [iv](https://github.com/xo/iv),
-[hail](https://github.com/xo/hail), and a pkg-config'urable version of
-Oracle InstantClient.
+[hail](https://github.com/xo/hail), [zuzu](https://github.com/xo/zuzu),
+and a pkg-config'urable version of Oracle InstantClient.
 
 ## Installing
 
@@ -24,6 +24,9 @@ $ brew install iv
 
 # install hail
 $ brew install hail
+
+# install zuzu
+$ brew install zuzu
 
 # install xo with oracle support
 $ brew install --with-oracle xo
@@ -77,6 +80,9 @@ $ brew upgrade iv
 # upgrade hail
 $ brew upgrade hail
 
+# upgrade zuzu
+$ brew upgrade zuzu
+
 # upgrade xo / usql with oracle and odbc support (see oracle installation notes above)
 $ brew upgrade --with-oracle xo
 $ brew upgrade --with-oracle --with-odbc usql
@@ -98,6 +104,9 @@ $ brew uninstall iv
 
 # uninstall hail
 $ brew uninstall hail
+
+# uninstall zuzu
+$ brew uninstall zuzu
 
 # remove tap
 $ brew untap xo/xo
