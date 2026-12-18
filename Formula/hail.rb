@@ -1,13 +1,11 @@
-$pkg     = "github.com/xo/hail"
-
 class Hail < Formula
   desc "a bash compatible shell"
-  homepage "https://#{$pkg}"
-  head "https://#{$pkg}.git", branch: "main"
+  homepage "https://github.com/xo/hail"
+  head "https://github.com/xo/hail.git", branch: "main"
   # hail has no variable for its version. Go writes the version into the
   # binary from the tag of the git checkout, as in a release build, so the
   # formula clones the tag instead of downloading an archive.
-  url "https://#{$pkg}.git",
+  url "https://github.com/xo/hail.git",
     tag:      "v0.1.4",
     revision: "051b428f88c59bac49f75190135ada70ec1e4447"
 
