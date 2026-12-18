@@ -1,9 +1,7 @@
-$pkg     = "github.com/xo/dbtpl"
-
 class Dbtpl < Formula
   desc "the templated code generator for databases, the successor of xo"
   homepage "https://dbtpl.xoxo.sh"
-  head "https://#{$pkg}.git", branch: "main"
+  head "https://github.com/xo/dbtpl.git", branch: "main"
   url "https://github.com/xo/dbtpl/archive/v1.4.1.tar.gz"
   sha256 "02fcf184043807bdf82584458282cbf63b255e3ae3350a4b72786c8b69ab57a2"
 
