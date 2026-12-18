@@ -1,6 +1,6 @@
 # About homebrew-xo
 
-Provides Homebrew formulas for [xo](https://github.com/xo/xo),
+Provides Homebrew formulas for [dbtpl](https://github.com/xo/dbtpl),
 [usql](https://github.com/xo/usql), [iv](https://github.com/xo/iv),
 [hail](https://github.com/xo/hail), and a pkg-config'urable version of
 Oracle InstantClient.
@@ -13,8 +13,8 @@ Install and use in the normal way with Homebrew:
 # add tap
 $ brew tap xo/xo
 
-# install xo
-$ brew install xo
+# install dbtpl
+$ brew install dbtpl
 
 # install usql with "most" drivers
 $ brew install usql
@@ -50,6 +50,13 @@ $ brew uninstall InstantClientTap/instantclient/instantclient-sdk
 $ brew untap InstantClientTap/instantclient
 ```
 
+### dbtpl replaces xo
+
+[dbtpl](https://github.com/xo/dbtpl) is the successor of `xo`, and its
+formula replaces the `xo` formula. `brew upgrade` replaces an installed `xo`
+with `dbtpl`, and `brew install xo` installs `dbtpl`. The command is now
+`dbtpl`, not `xo`.
+
 ## Upgrading
 
 Upgrade in the usual way with Homebrew:
@@ -58,8 +65,8 @@ Upgrade in the usual way with Homebrew:
 # upgrade formulae
 $ brew upgrade
 
-# upgrade xo
-$ brew upgrade xo
+# upgrade dbtpl
+$ brew upgrade dbtpl
 
 # upgrade usql
 $ brew upgrade usql
@@ -80,8 +87,8 @@ $ brew upgrade --with-oracle --with-odbc usql
 Uninstall in the usual way with Homebrew:
 
 ```sh
-# uninstall xo
-$ brew uninstall xo
+# uninstall dbtpl
+$ brew uninstall dbtpl
 
 # uninstall usql
 $ brew uninstall usql
