@@ -4,8 +4,8 @@ class Transit < Formula
   head "https://github.com/xo/transit.git", branch: "main"
   # The workflow homebrew.yml of xo/transit rewrites the lines url and sha256
   # for each release.
-  url "https://github.com/xo/transit/archive/v0.12.0.tar.gz"
-  sha256 "afa835257555b974306e16c72d3bd43095b85de6a56d695bbf23e7331bb240aa"
+  url "https://github.com/xo/transit/archive/v0.13.0.tar.gz"
+  sha256 "ca7eff6dbb53270f1b91c8d7365a4f2da14015f6e24a27bbfb124f8209eaac64"
   license all_of: ["MIT", "BSD-2-Clause", "Unicode-DFS-2016"]
 
   depends_on "go" => :build
