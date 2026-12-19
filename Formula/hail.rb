@@ -6,8 +6,8 @@ class Hail < Formula
   # binary from the tag of the git checkout, as in a release build, so the
   # formula clones the tag instead of downloading an archive.
   url "https://github.com/xo/hail.git",
-    tag:      "v0.1.5",
-    revision: "2aed3aebf147f46eb853171eaaf662c8bd2e3ff0"
+    tag:      "v0.2.0",
+    revision: "8dbcf1be0b84d0fd81680f2dffb8e50087e2f9ac"
 
   depends_on "go" => :build
 
