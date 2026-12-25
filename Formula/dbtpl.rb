@@ -2,8 +2,8 @@ class Dbtpl < Formula
   desc "the templated code generator for databases, the successor of xo"
   homepage "https://dbtpl.xoxo.sh"
   head "https://github.com/xo/dbtpl.git", branch: "main"
-  url "https://github.com/xo/dbtpl/archive/v1.4.3.tar.gz"
-  sha256 "d9769b0f5dd33a658236ed0aeea3481123112ada65e5d598fb8dd418b0867b68"
+  url "https://github.com/xo/dbtpl/archive/v1.4.6.tar.gz"
+  sha256 "61d56a5d96391677c110e3cb5cad3787ba8438e2a8f8e9e2f02006e9c1fa5623"
 
   depends_on "go" => :build
 
