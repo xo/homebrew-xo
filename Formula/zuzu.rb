@@ -4,8 +4,8 @@ class Zuzu < Formula
   head "https://github.com/xo/zuzu.git", branch: "main"
   # The workflow homebrew.yml of xo/zuzu rewrites the lines url and sha256
   # for each release. v0.14.0 is the first release that holds the command.
-  url "https://github.com/xo/zuzu/archive/v0.14.2.tar.gz"
-  sha256 "3339ac9a1827d8126c21968e569e5ff04c504fd53579efdcb1675be6d2bab05f"
+  url "https://github.com/xo/zuzu/archive/v0.14.3.tar.gz"
+  sha256 "7ce000338589b92dca0ce7338d94687fe83f5c298fe16f4539c7f76c092c56cb"
   license all_of: ["MIT", "EPL-2.0"]
 
   depends_on "go" => :build
