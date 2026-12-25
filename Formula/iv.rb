@@ -2,8 +2,8 @@ class Iv < Formula
   desc "a command-line image viewer using terminal graphics (Sixel, iTerm, Kitty)"
   homepage "https://github.com/xo/iv"
   head "https://github.com/xo/iv.git", branch: "main"
-  url "https://github.com/xo/iv/archive/v0.24.5.tar.gz"
-  sha256 "98a43dea9468e180c09088bc7b73bf4784352c782277d4a1f9981360f3c29677"
+  url "https://github.com/xo/iv/archive/v0.24.8.tar.gz"
+  sha256 "34f16392a3617c314cff1a89362fa637b3a9ecd13d3b9038a8916acdb6b0b988"
 
   depends_on "go" => :build
 
