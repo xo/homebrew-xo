@@ -2,9 +2,8 @@
 
 Provides Homebrew formulas for [dbtpl](https://github.com/xo/dbtpl),
 [usql](https://github.com/xo/usql), [iv](https://github.com/xo/iv),
-[hail](https://github.com/xo/hail), [zuzu](https://github.com/xo/zuzu),
-[transit](https://github.com/xo/transit), and a pkg-config'urable version of
-Oracle InstantClient.
+[hail](https://github.com/xo/hail), [zuzu](https://github.com/xo/zuzu) and
+[transit](https://github.com/xo/transit).
 
 ## Installing
 
@@ -17,7 +16,7 @@ $ brew tap xo/xo
 # install dbtpl
 $ brew install dbtpl
 
-# install usql with "most" drivers
+# install usql
 $ brew install usql
 
 # install iv
@@ -31,30 +30,16 @@ $ brew install zuzu
 
 # install transit
 $ brew install transit
-
-# install xo with oracle support
-$ brew install --with-oracle xo
-
-# install usql with oracle and odbc support
-$ brew install --with-oracle --with-odbc usql
 ```
 
-### Oracle Notes
+### usql and ODBC
 
-Oracle database support for `xo` and `usql` can be enabled by passing the
-`--with-oracle` option during install or upgrade. Please note, however, that
-the `xo` and `usql` formulae contained in this repository are not compatible
-with the InstantClientTap/instantclient/instantclient-* formulae.
-
-Please uninstall that tap and any installed formulae first before installing
-the `xo` or `usql` formulae:
+[usql](https://github.com/xo/usql) has every driver that a release has, the
+drivers for Oracle and ODBC too, so its formula has no options. To open a
+database through ODBC, install an ODBC driver manager:
 
 ```sh
-# uninstall the instantclient-sdk formula
-$ brew uninstall InstantClientTap/instantclient/instantclient-sdk
-
-# remove conflicting tap
-$ brew untap InstantClientTap/instantclient
+$ brew install unixodbc
 ```
 
 ### dbtpl replaces xo
@@ -89,10 +74,6 @@ $ brew upgrade zuzu
 
 # upgrade transit
 $ brew upgrade transit
-
-# upgrade xo / usql with oracle and odbc support (see oracle installation notes above)
-$ brew upgrade --with-oracle xo
-$ brew upgrade --with-oracle --with-odbc usql
 ```
 
 ## Uninstalling
