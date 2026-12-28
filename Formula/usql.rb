@@ -2,8 +2,8 @@ class Usql < Formula
   desc "universal command-line interface for SQL databases"
   homepage "https://usql.app"
   head "https://github.com/xo/usql.git", branch: "main"
-  url "https://github.com/xo/usql/archive/v0.22.1.tar.gz"
-  sha256 "8cf1289f427268031e41a5c8ba6a3d843b0a26fc8f6da346f59e9531323c2a83"
+  url "https://github.com/xo/usql/archive/v0.22.2.tar.gz"
+  sha256 "ae2bdb9f9d6228b0551591b323f777e7c8639dd309235c12c5621626b514e131"
 
   depends_on "go" => :build
 
